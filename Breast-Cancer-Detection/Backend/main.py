@@ -29,10 +29,10 @@ app.add_middleware(
 )
 
 CLASS_NAMES = [
-    'Benign with Density=1',  'Malignant with Density=1',
-    'Benign with Density=2',  'Malignant with Density=2',
-    'Benign with Density=3',  'Malignant with Density=3',
-    'Benign with Density=4',  'Malignant with Density=4'
+    'Benigno con Densidad=1',  'Maligno con Densidad=1',
+    'Benigno con Densidad=2',  'Maligno con Densidad=2',
+    'Benigno con Densidad=3',  'Maligno con Densidad=3',
+    'Benigno con Densidad=4',  'Maligno con Densidad=4'
 ]
 
 def load_model():

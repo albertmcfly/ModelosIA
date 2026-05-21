@@ -8,7 +8,7 @@ from tensorflow.keras.applications import DenseNet201
 
 def download_model():
     os.makedirs("model", exist_ok=True)
-    if os.path.exists("model/model.keras"):  # ✅ ya existe, no volver a crear
+    if os.path.exists("model/model.keras"): 
         return
     model = keras.Sequential()
     conv_base = DenseNet201(
